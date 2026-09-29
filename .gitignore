@@ -29,22 +29,18 @@ lerna-debug.log*
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
 
 # dotenv environment variable files
-.env
 .env.development.local
 .env.test.local
 .env.production.local
-.env.local
 .env.prod
 
-.dockerignore
-Dockerfile
+
 # temp directory
 .temp
 .tmp
@@ -60,3 +56,4 @@ report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
 # Custom instructions
 .gemini/instructions.md
+config.bat
